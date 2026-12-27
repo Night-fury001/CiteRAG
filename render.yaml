@@ -1,0 +1,22 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+# One free web service: FastAPI serves the API and the built React frontend.
+# Note: free-tier storage is ephemeral, so uploaded/indexed sources reset
+# when the service restarts or redeploys.
+services:
+  - type: web
+    name: citerag-atharva
+    runtime: python
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: pip install -r backend/requirements.txt && cd frontend && npm ci && npm run build
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      # No Ollama/Gemini on Render: use the grounded extractive generator.
+      # Set LLM_PROVIDER=gemini and add GEMINI_API_KEY in the Render
+      # dashboard to use Gemini instead (never commit the key).
+      - key: LLM_PROVIDER
+        value: extractive
