@@ -11,6 +11,10 @@ codebases, and public GitHub repositories. Every answer claim carries an
 exact, verifier-checked citation — the exact PDF page or the exact code
 lines it came from.
 
+**▶ Live demo:** https://citerag-atharva.onrender.com
+(free tier — first load may take ~1 minute to wake; uploaded sources
+reset when the service restarts)
+
 ## Features
 
 - **Exact citations, not invented ones** — citations are resolved by a
