@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+PyMuPDF
+python-multipart
+pydantic
+pydantic-settings
+rank-bm25
+qdrant-client
+# Optional, for real BGE embeddings (heavy; hashing fallback otherwise):
+# sentence-transformers
+# Optional, for the Gemini provider:
+# google-genai

@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets / local config
+.env
+backend/.env
+
+# Runtime storage (uploaded files, indexes, databases)
+backend/storage/
+*.db
+*.sqlite
+*.pkl
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Generated demo binaries (regenerate with demo/make_demo.py)
+demo/*.pdf
+demo/*.zip
+
+# Screenshots / OS files
+screenshots/
+.DS_Store

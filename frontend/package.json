@@ -1,0 +1,1 @@
+{"dependencies":{"lucide-react":"^0.469.0","react":"^19.0.0","react-dom":"^19.0.0","swagger-ui-dist":"^5.36.0"},"devDependencies":{"@vitejs/plugin-react":"^4.3.4","vite":"^6.0.0"},"name":"citerag-frontend","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
